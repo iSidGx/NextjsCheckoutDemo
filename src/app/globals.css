@@ -25,11 +25,6 @@ h4 {
   font-family: var(--font-display);
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
 button,
 input,
 select {
